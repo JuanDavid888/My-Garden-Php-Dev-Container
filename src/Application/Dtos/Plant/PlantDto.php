@@ -39,9 +39,9 @@ class PlantDto implements ArraySerializableDto
     public function toArray(): array
     {
         return [
-            'name' => htmlspecialchars($this->args['name']),
-            'email' => htmlspecialchars($this->args['email']),
-            'password' => password_hash($this->args['password'], PASSWORD_DEFAULT)
+            'nombre' => htmlspecialchars($this->args['nombre']),
+            'familia' => htmlspecialchars($this->args['familia']),
+            'categoria' => htmlspecialchars($this->args['categoria']),
         ];
     }
 }
