@@ -8,9 +8,9 @@ use Illuminate\Database\Eloquent\Model;
 
 class User extends Model
 {
-    protected $table = 'users';
+    protected $table = 'usuarios';
     protected $primaryKey = 'id';
     public $timestamps = false;
-    protected $fillable = ['name', 'email', 'password'];
-    protected $hidden = ['password'];
+    protected $fillable = ['nombre', 'correo', 'contrasena'];
+    protected $hidden = ['contrasena'];
 }

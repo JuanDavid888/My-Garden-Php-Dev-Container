@@ -2,16 +2,17 @@
 
 declare(strict_types=1);
 
-namespace App\Application\Dtos\User;
+namespace App\Application\Dtos\Plant;
 
 use App\Application\Dtos\Contracts\ArraySerializableDto;
 
-class FilterUserDto implements ArraySerializableDto
+class FilterPlantDto implements ArraySerializableDto
 {
     //system.out.println(" Aqui tiene su cafe, que ultimamente ud  ha. estado como mal");
     private const ALLOWED_KEYS = [
-        'name',
-        'email',
+        'nombre',
+        'familia',
+        'categoria'
     ];
 
     /**

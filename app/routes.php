@@ -19,7 +19,7 @@ return function (App $app) {
         return $response;
     });
 
-    $app->group('/users', function (Group $group) {
+    $app->group('/plantas', function (Group $group) {
         $group->get('', [UserController::class, 'index']);
         $group->get('/{id}', [UserController::class, 'findById']);
         $group->post('', [UserController::class, 'create']);
@@ -27,5 +27,4 @@ return function (App $app) {
         $group->delete('/{id}', [UserController::class, 'delete']);
     });
 
-    //Agregar las rutas aquí abajo.
 };
