@@ -42,6 +42,18 @@ class ElloquentPlantRepository implements PlantRepository
     /**
      * {@inheritdoc}
      */
+    public function findPlantOfCategory(int $category): Plant
+    {
+        try {
+            return Plant::findOrFail($category);
+        } catch (ModelNotFoundException $e) {
+            throw new PlantNotFoundException();
+        }
+    }
+
+    /**
+     * {@inheritdoc}
+     */
     public function deletePlant(int $id): bool
     {
         $plant = $this->findPlantOfId($id);
